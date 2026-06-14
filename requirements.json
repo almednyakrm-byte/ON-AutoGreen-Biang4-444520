@@ -1,0 +1,52 @@
+{
+  "project_type": "dashboard",
+  "modules": [
+    "vehicles",
+    "maintenance",
+    "fuel",
+    "routes",
+    "drivers"
+  ],
+  "pages": [
+    "home",
+    "vehicles_list",
+    "vehicle_details",
+    "maintenance_schedule",
+    "fuel_consumption",
+    "routes_map",
+    "drivers_list",
+    "driver_profile",
+    "login",
+    "register",
+    "admin_dashboard"
+  ],
+  "permissions": {
+    "guest": [
+      "home",
+      "vehicles_list",
+      "login",
+      "register"
+    ],
+    "user": [
+      "home",
+      "vehicles_list",
+      "vehicle_details",
+      "maintenance_schedule",
+      "fuel_consumption",
+      "routes_map",
+      "drivers_list",
+      "driver_profile",
+      "login",
+      "register"
+    ],
+    "admin": [
+      "admin_dashboard",
+      "vehicles_manage",
+      "maintenance_manage",
+      "fuel_manage",
+      "routes_manage",
+      "drivers_manage",
+      "users_manage"
+    ]
+  }
+}
